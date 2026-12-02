@@ -73,6 +73,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
 | Compute the Learning Target |  | https://www.tensortonic.com/projects/rl-environment/rl-env-learning-target |
 | Move an Agent on a Grid |  | https://www.tensortonic.com/projects/rl-environment/rl-env-move-agent |
+| Score a Path with a Safe Progress Bonus |  | https://www.tensortonic.com/projects/rl-environment/rl-env-progress-bonus |
 | Decide the Reward and Whether the Episode Ended |  | https://www.tensortonic.com/projects/rl-environment/rl-env-step-outcome |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/sawairohan90)
